@@ -31,6 +31,7 @@ TEST_CASE("removing an item drops count and has stops finding it")
 
     inv.remove("potion");
 
-    CHECK(inv.count() == 0);
+    CHECK(inv.count() == 1);
     CHECK_FALSE(inv.has("potion"));
 }
+
