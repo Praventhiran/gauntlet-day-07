@@ -11,3 +11,14 @@ int Inventory::count() const
 {
     return m_items.size();
 }
+
+bool Inventory::has(const std::string& item) const
+{
+    for (const std::string& current : m_items)
+    {
+        if (current == item)
+            return true;
+    }
+
+    return false;
+}

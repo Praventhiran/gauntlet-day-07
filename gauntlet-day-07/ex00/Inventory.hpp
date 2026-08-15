@@ -11,6 +11,7 @@ public:
     void add(const std::string& item);
 
     int count() const;
+    bool has(const std::string& item) const;
 
 
 private:
