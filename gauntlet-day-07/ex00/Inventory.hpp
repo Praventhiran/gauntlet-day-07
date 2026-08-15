@@ -10,8 +10,11 @@ public:
 
     void add(const std::string& item);
 
-    int count() const;
     bool has(const std::string& item) const;
+
+    int count() const;
+
+    void remove(const std::string& item);
 
 
 private:
