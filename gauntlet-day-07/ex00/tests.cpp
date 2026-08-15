@@ -31,7 +31,19 @@ TEST_CASE("removing an item drops count and has stops finding it")
 
     inv.remove("potion");
 
-    CHECK(inv.count() == 1);
+    CHECK(inv.count() == 0);
     CHECK_FALSE(inv.has("potion"));
 }
 
+
+TEST_CASE("removing a missing item is a no-op")
+{
+    Inventory inv;
+
+    inv.add("potion");
+
+    inv.remove("sword");
+
+    CHECK(inv.count() == 1);
+    CHECK(inv.has("potion"));
+}
